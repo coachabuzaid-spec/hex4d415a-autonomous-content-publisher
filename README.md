@@ -1,6 +1,6 @@
 # HEX4D415A | Autonomous Content Publisher
 
-**Private evaluation preview - v0.2.0-preview**
+**Private evaluation preview - v0.2.1-preview**
 
 Offline scheduling, content handoff validation and transactional simulated delivery.
 
@@ -10,7 +10,7 @@ Offline scheduling, content handoff validation and transactional simulated deliv
 | Planned pricing | USD 39/month per workspace |
 | Proprietary integration | Private |
 | Preview runtime | Python 3.12; standard library only |
-| Evidence | 17 local tests; latest qualification evidence |
+| Evidence | 18 local tests; latest qualification evidence |
 
 ## Verified preview capabilities
 
@@ -42,8 +42,11 @@ No real account, social network, media upload or billing was connected. These re
 ## Before commercial availability
 
 Real platform adapters and permissions, authenticated approval, actual asset verification, external delivery reconciliation, recurring scheduler, independent security review, service terms, support and verified billing remain pending. The displayed subscription price is planned, not a checkout offer. Public issues are for non-confidential product questions only.
-## Latest qualification: v0.2.0-preview
+## Latest qualification: v0.2.1-preview
 
 Verifies actual local asset bytes before scheduling metadata. The internal 590926-byte showcase passed SHA-256 verification; identical requests yielded the same job, one simulated receipt at due time, zero duplicate receipts and zero external posts. No platform adapter or upload.
 
 [Qualification summary](latest-qualification.json). Private release verified; not available for purchase.
+
+## Schedule integrity qualification
+An isolated 100-job, six-worker test produced 100 simulated receipts with no duplicates. The due timestamp is now checked against the reviewed canonical job before committing a receipt; an inconsistent batch rolls back. 18 local tests on Windows with two installed Python versions. No external account or real post; no commercial approval.
