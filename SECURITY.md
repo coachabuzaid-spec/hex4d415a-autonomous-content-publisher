@@ -1,0 +1,1 @@
+Public documentation and synthetic evidence only. Never submit account credentials, confidential media or access tokens to issues.

@@ -1,0 +1,29 @@
+{
+    "commercial_release":  false,
+    "due":  {
+                "external_posts":  0,
+                "simulated_count":  1
+            },
+    "duplicate_same_id":  true,
+    "early":  {
+                  "external_posts":  0,
+                  "simulated_count":  0
+              },
+    "final":  {
+                  "external_posts":  0,
+                  "simulated_receipts":  1,
+                  "states":  {
+                                 "awaiting_review":  1,
+                                 "cancelled":  1,
+                                 "ready":  1,
+                                 "simulated":  1
+                             }
+              },
+    "fixture":  "synthetic",
+    "real_platform_connected":  false,
+    "repeat":  {
+                   "external_posts":  0,
+                   "simulated_count":  0
+               },
+    "version":  "0.1.0-preview"
+}

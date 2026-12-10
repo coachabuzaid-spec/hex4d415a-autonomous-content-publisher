@@ -1,0 +1,1 @@
+Copyright 2026 HEX4D415A. Public documentation and synthetic evidence only; no proprietary software or commercial license is provided. Independently released open-source code retains Apache-2.0 rights.
