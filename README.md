@@ -1,6 +1,6 @@
 # HEX4D415A | Autonomous Content Publisher
 
-**Private evaluation preview — v0.1.0-preview**
+**Private evaluation preview - v0.2.0-preview**
 
 Offline scheduling, content handoff validation and transactional simulated delivery.
 
@@ -10,7 +10,7 @@ Offline scheduling, content handoff validation and transactional simulated deliv
 | Planned pricing | USD 39/month per workspace |
 | Proprietary integration | Private |
 | Preview runtime | Python 3.12; standard library only |
-| Evidence | 13 local integration tests; synthetic SQLite simulation |
+| Evidence | 17 local tests; latest qualification evidence |
 
 ## Verified preview capabilities
 
@@ -42,3 +42,8 @@ No real account, social network, media upload or billing was connected. These re
 ## Before commercial availability
 
 Real platform adapters and permissions, authenticated approval, actual asset verification, external delivery reconciliation, recurring scheduler, independent security review, service terms, support and verified billing remain pending. The displayed subscription price is planned, not a checkout offer. Public issues are for non-confidential product questions only.
+## Latest qualification: v0.2.0-preview
+
+Verifies actual local asset bytes before scheduling metadata. The internal 590926-byte showcase passed SHA-256 verification; identical requests yielded the same job, one simulated receipt at due time, zero duplicate receipts and zero external posts. No platform adapter or upload.
+
+[Qualification summary](latest-qualification.json). Private release verified; not available for purchase.

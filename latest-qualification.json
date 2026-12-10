@@ -1,0 +1,8 @@
+{
+    "version":  "v0.2.0-preview",
+    "local_tests_passed":  17,
+    "private_release_verified":  true,
+    "release_assets_digest_verified":  1,
+    "scope":  "Verifies actual local asset bytes before scheduling metadata. The internal 590926-byte showcase passed SHA-256 verification; identical requests yielded the same job, one simulated receipt at due time, zero duplicate receipts and zero external posts. No platform adapter or upload.",
+    "commercial_ready":  false
+}
